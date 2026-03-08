@@ -1,0 +1,10 @@
+
+uv init .
+
+uv add python-dotenv trafilatura fastmcp openai httpx 
+
+
+
+uv run client.py
+
+
